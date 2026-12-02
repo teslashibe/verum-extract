@@ -9,7 +9,7 @@ import (
 )
 
 type Normalizer struct {
-	registry    *compounds.Registry
+	registry     *compounds.Registry
 	autoRegister bool
 }
 
@@ -28,11 +28,11 @@ func WithAutoRegister() NormalizerOption {
 }
 
 type Stats struct {
-	TotalCompounds int                `json:"total_compounds"`
-	Matched        int                `json:"matched"`
-	Unmatched      int                `json:"unmatched"`
-	AutoRegistered int                `json:"auto_registered"`
-	MatchRate      float64            `json:"match_rate"`
+	TotalCompounds int                 `json:"total_compounds"`
+	Matched        int                 `json:"matched"`
+	Unmatched      int                 `json:"unmatched"`
+	AutoRegistered int                 `json:"auto_registered"`
+	MatchRate      float64             `json:"match_rate"`
 	UnmatchedNames []UnmatchedCompound `json:"unmatched_names,omitempty"`
 }
 
@@ -225,52 +225,52 @@ var stripWords = []string{
 }
 
 var abbreviations = map[string]string{
-	"bpc":     "BPC-157",
-	"bpc157":  "BPC-157",
-	"bpc 157": "BPC-157",
-	"tb":      "TB-500",
-	"tb4":     "TB-500",
-	"tb500":   "TB-500",
-	"tb 500":  "TB-500",
-	"thymosin beta-4":  "TB-500",
-	"thymosin beta 4":  "TB-500",
-	"ipa":     "Ipamorelin",
-	"cjc":     "CJC-1295",
-	"cjc1295": "CJC-1295",
-	"tesa":    "Tesamorelin",
-	"sema":    "Semaglutide",
-	"tirz":    "Tirzepatide",
-	"reta":    "Retatrutide",
-	"mt2":     "Melanotan II",
-	"mt-2":    "Melanotan II",
-	"mt 2":    "Melanotan II",
-	"mt1":     "Melanotan I",
-	"mt-1":    "Melanotan I",
-	"ghk":     "GHK-Cu",
-	"ghkcu":   "GHK-Cu",
-	"hgh frag":      "HGH Fragment 176-191",
-	"hgh fragment":  "HGH Fragment 176-191",
-	"na selank":     "Selank",
-	"na-selank":     "Selank",
-	"n-acetyl-selank":    "Selank",
-	"n-acetyl selank":    "Selank",
-	"n acetyl selank":    "Selank",
-	"na semax":      "Semax",
-	"na-semax":      "Semax",
-	"n-acetyl-semax":     "Semax",
-	"n-acetyl semax":     "Semax",
-	"n acetyl semax":     "Semax",
-	"na semax amidate":   "Semax",
+	"bpc":                    "BPC-157",
+	"bpc157":                 "BPC-157",
+	"bpc 157":                "BPC-157",
+	"tb":                     "TB-500",
+	"tb4":                    "TB-500",
+	"tb500":                  "TB-500",
+	"tb 500":                 "TB-500",
+	"thymosin beta-4":        "TB-500",
+	"thymosin beta 4":        "TB-500",
+	"ipa":                    "Ipamorelin",
+	"cjc":                    "CJC-1295",
+	"cjc1295":                "CJC-1295",
+	"tesa":                   "Tesamorelin",
+	"sema":                   "Semaglutide",
+	"tirz":                   "Tirzepatide",
+	"reta":                   "Retatrutide",
+	"mt2":                    "Melanotan II",
+	"mt-2":                   "Melanotan II",
+	"mt 2":                   "Melanotan II",
+	"mt1":                    "Melanotan I",
+	"mt-1":                   "Melanotan I",
+	"ghk":                    "GHK-Cu",
+	"ghkcu":                  "GHK-Cu",
+	"hgh frag":               "HGH Fragment 176-191",
+	"hgh fragment":           "HGH Fragment 176-191",
+	"na selank":              "Selank",
+	"na-selank":              "Selank",
+	"n-acetyl-selank":        "Selank",
+	"n-acetyl selank":        "Selank",
+	"n acetyl selank":        "Selank",
+	"na semax":               "Semax",
+	"na-semax":               "Semax",
+	"n-acetyl-semax":         "Semax",
+	"n-acetyl semax":         "Semax",
+	"n acetyl semax":         "Semax",
+	"na semax amidate":       "Semax",
 	"n-acetyl amidate semax": "Semax",
-	"semax amidate":      "Semax",
-	"hgh secretagogues":  "HGH",
-	"cjc no dac":    "CJC-1295",
-	"cjc-1295 dac":  "CJC-1295 DAC",
-	"cjc with dac":  "CJC-1295 DAC",
-	"cjc w dac":     "CJC-1295 DAC",
-	"gonadorelin":   "Gonadorelin",
-	"nad":           "NAD+",
-	"wolverine":     "BPC-157",
+	"semax amidate":          "Semax",
+	"hgh secretagogues":      "HGH",
+	"cjc no dac":             "CJC-1295",
+	"cjc-1295 dac":           "CJC-1295 DAC",
+	"cjc with dac":           "CJC-1295 DAC",
+	"cjc w dac":              "CJC-1295 DAC",
+	"gonadorelin":            "Gonadorelin",
+	"nad":                    "NAD+",
+	"wolverine":              "BPC-157",
 }
 
 func canonicalize(raw string) string {

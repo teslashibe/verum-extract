@@ -3,28 +3,28 @@ package extraction
 import "time"
 
 type Report struct {
-	ID               string          `json:"id"`
-	SourceID         string          `json:"source_id"`
-	SourceType       string          `json:"source_type"`
-	SourceURL        string          `json:"source_url,omitempty"`
-	AuthorHash       string          `json:"author_hash"`
-	ConfidenceTier   int             `json:"confidence_tier"`
-	DatePublished    *time.Time      `json:"date_published,omitempty"`
-	ReportedSex      *string         `json:"reported_sex,omitempty"`
-	ReportedAgeRange *string         `json:"reported_age_range,omitempty"`
-	ReportedWeight   *WeightValue    `json:"reported_weight,omitempty"`
-	TrainingStatus   *string         `json:"training_status,omitempty"`
-	HealthConditions []string        `json:"health_conditions,omitempty"`
-	PeptideExperience *string        `json:"peptide_experience,omitempty"`
-	Compounds        []ReportCompound   `json:"compounds"`
-	Benefits         []ReportBenefit    `json:"benefits,omitempty"`
-	SideEffects      []ReportSideEffect `json:"side_effects,omitempty"`
-	Biomarkers       []ReportBiomarker  `json:"biomarkers,omitempty"`
-	ProtocolNotes    *string            `json:"protocol_notes,omitempty"`
-	OverallSentiment string             `json:"overall_sentiment"`
-	LLMConfidence    float64            `json:"llm_confidence"`
-	ExtractionModel  string             `json:"extraction_model"`
-	ExtractedAt      time.Time          `json:"extracted_at"`
+	ID                string             `json:"id"`
+	SourceID          string             `json:"source_id"`
+	SourceType        string             `json:"source_type"`
+	SourceURL         string             `json:"source_url,omitempty"`
+	AuthorHash        string             `json:"author_hash"`
+	ConfidenceTier    int                `json:"confidence_tier"`
+	DatePublished     *time.Time         `json:"date_published,omitempty"`
+	ReportedSex       *string            `json:"reported_sex,omitempty"`
+	ReportedAgeRange  *string            `json:"reported_age_range,omitempty"`
+	ReportedWeight    *WeightValue       `json:"reported_weight,omitempty"`
+	TrainingStatus    *string            `json:"training_status,omitempty"`
+	HealthConditions  []string           `json:"health_conditions,omitempty"`
+	PeptideExperience *string            `json:"peptide_experience,omitempty"`
+	Compounds         []ReportCompound   `json:"compounds"`
+	Benefits          []ReportBenefit    `json:"benefits,omitempty"`
+	SideEffects       []ReportSideEffect `json:"side_effects,omitempty"`
+	Biomarkers        []ReportBiomarker  `json:"biomarkers,omitempty"`
+	ProtocolNotes     *string            `json:"protocol_notes,omitempty"`
+	OverallSentiment  string             `json:"overall_sentiment"`
+	LLMConfidence     float64            `json:"llm_confidence"`
+	ExtractionModel   string             `json:"extraction_model"`
+	ExtractedAt       time.Time          `json:"extracted_at"`
 }
 
 type WeightValue struct {

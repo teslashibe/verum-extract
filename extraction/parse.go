@@ -10,14 +10,14 @@ import (
 )
 
 type rawReport struct {
-	Author            string          `json:"author"`
-	ConfidenceTier    int             `json:"confidence_tier"`
-	ReportedSex       *string         `json:"reported_sex"`
-	ReportedAgeRange  *string         `json:"reported_age_range"`
-	ReportedWeight    *WeightValue    `json:"reported_weight"`
-	TrainingStatus    *string         `json:"training_status"`
-	HealthConditions  []string        `json:"health_conditions"`
-	PeptideExperience *string         `json:"peptide_experience"`
+	Author            string             `json:"author"`
+	ConfidenceTier    int                `json:"confidence_tier"`
+	ReportedSex       *string            `json:"reported_sex"`
+	ReportedAgeRange  *string            `json:"reported_age_range"`
+	ReportedWeight    *WeightValue       `json:"reported_weight"`
+	TrainingStatus    *string            `json:"training_status"`
+	HealthConditions  []string           `json:"health_conditions"`
+	PeptideExperience *string            `json:"peptide_experience"`
 	Compounds         []ReportCompound   `json:"compounds"`
 	Benefits          []ReportBenefit    `json:"benefits"`
 	SideEffects       []ReportSideEffect `json:"side_effects"`

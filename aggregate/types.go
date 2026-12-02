@@ -3,20 +3,20 @@ package aggregate
 import "time"
 
 type CompoundProfile struct {
-	CompoundID         string              `json:"compound_id"`
-	DisplayName        string              `json:"display_name"`
-	Category           string              `json:"category"`
-	TotalReports       int                 `json:"total_reports"`
-	ReportsByTier      map[int]int         `json:"reports_by_tier"`
-	TopBenefits        []RankedItem        `json:"top_benefits"`
-	TopSideEffects     []RankedSideEffect  `json:"top_side_effects"`
-	CommonDoses        []DoseProtocol      `json:"common_doses"`
-	CommonStacks       []StackEntry        `json:"common_stacks"`
-	AvgCycleLengthDays *float64            `json:"avg_cycle_length_days,omitempty"`
-	AvgSentimentScore  *float64            `json:"avg_sentiment_score,omitempty"`
-	SentimentBreakdown SentimentBreakdown  `json:"sentiment_breakdown"`
-	LimitedData        bool                `json:"limited_data"`
-	GeneratedAt        time.Time           `json:"generated_at"`
+	CompoundID         string             `json:"compound_id"`
+	DisplayName        string             `json:"display_name"`
+	Category           string             `json:"category"`
+	TotalReports       int                `json:"total_reports"`
+	ReportsByTier      map[int]int        `json:"reports_by_tier"`
+	TopBenefits        []RankedItem       `json:"top_benefits"`
+	TopSideEffects     []RankedSideEffect `json:"top_side_effects"`
+	CommonDoses        []DoseProtocol     `json:"common_doses"`
+	CommonStacks       []StackEntry       `json:"common_stacks"`
+	AvgCycleLengthDays *float64           `json:"avg_cycle_length_days,omitempty"`
+	AvgSentimentScore  *float64           `json:"avg_sentiment_score,omitempty"`
+	SentimentBreakdown SentimentBreakdown `json:"sentiment_breakdown"`
+	LimitedData        bool               `json:"limited_data"`
+	GeneratedAt        time.Time          `json:"generated_at"`
 }
 
 type RankedItem struct {
