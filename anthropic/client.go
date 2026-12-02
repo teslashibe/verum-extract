@@ -46,9 +46,9 @@ func New(apiKey string, opts ...Option) *Client {
 }
 
 func WithModel(model string) Option         { return func(c *Client) { c.model = model } }
-func WithBaseURL(url string) Option          { return func(c *Client) { c.baseURL = url } }
-func WithHTTPClient(hc *http.Client) Option  { return func(c *Client) { c.httpClient = hc } }
-func WithMaxTokens(n int) Option             { return func(c *Client) { c.maxTokens = n } }
+func WithBaseURL(url string) Option         { return func(c *Client) { c.baseURL = url } }
+func WithHTTPClient(hc *http.Client) Option { return func(c *Client) { c.httpClient = hc } }
+func WithMaxTokens(n int) Option            { return func(c *Client) { c.maxTokens = n } }
 
 func (c *Client) Model() string { return c.model }
 

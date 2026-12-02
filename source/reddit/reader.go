@@ -119,8 +119,8 @@ func (r *Reader) toInput(p Post) extraction.ExtractionInput {
 
 	sourceURL := "https://www.reddit.com" + p.Permalink
 	meta := map[string]any{
-		"subreddit":   p.Subreddit,
-		"score":       p.Score,
+		"subreddit":    p.Subreddit,
+		"score":        p.Score,
 		"upvote_ratio": p.UpvoteRatio,
 		"num_comments": p.NumComments,
 		"flair":        p.LinkFlairText,
